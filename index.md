@@ -588,7 +588,7 @@ code, pre { font-family: "JetBrains Mono", "SF Mono", Menlo, monospace !importan
 
 <div class="meta-bar">
   <div><span class="meta-label">Author</span> <span class="meta-value">Mathis Delsart</span></div>
-  <div><span class="meta-label">Last update</span> <span class="meta-value">May 26, 2026</span></div>
+  <div><span class="meta-label">Last update</span> <span class="meta-value">December 2026</span></div>
   <div><span class="meta-label">Map</span> <span class="meta-value"><code>basesWorkers16x16A</code></span></div>
   <div><span class="meta-label">Evaluation</span> <span class="meta-value">deterministic policy</span></div>
 </div>
@@ -600,24 +600,24 @@ code, pre { font-family: "JetBrains Mono", "SF Mono", Menlo, monospace !importan
     <div class="stat-note">Full tournament</div>
   </div>
   <div class="stat-card">
-    <div class="stat-label">Games shown</div>
-    <div class="stat-value">36</div>
-    <div class="stat-note">Both starting positions</div>
+    <div class="stat-label">Tournament win rate</div>
+    <div class="stat-value">96.67%</div>
+    <div class="stat-note">19-agent round-robin</div>
   </div>
   <div class="stat-card">
-    <div class="stat-label">Wins</div>
-    <div class="stat-value">35</div>
+    <div class="stat-label">Games shown</div>
+    <div class="stat-value">35/36</div>
     <div class="stat-note">1 loss (WorkerRush, P0)</div>
   </div>
   <div class="stat-card">
-    <div class="stat-label">Win rate</div>
+    <div class="stat-label">Shown games won</div>
     <div class="stat-value">97.2%</div>
     <div class="stat-note">Deterministic play</div>
   </div>
 </div>
 
 <div class="intro-callout">
-This page hosts the supplementary material for the Work-in-Progress paper on competitive single-map MicroRTS agents. It includes <strong>(i)</strong> a summary of the final tournament on <code>basesWorkers16x16A</code> (final standings and head-to-head matrix), <strong>(ii)</strong> one recorded game per starting position (P0 and P1) for each of the 18 opponents in the tournament, and <strong>(iii)</strong> detailed game-theoretic metrics (Nash, Alpha-Rank, Copeland, robustness) behind the ranking.
+This page hosts the supplementary material for the IEEE CoG 2026 paper <em>Combining Spatial and Entity-Based Reasoning for Competitive MicroRTS via U-Net and Transformers</em> (<a href="https://doi.org/10.1109/CoG67430.2026.11778701">DOI</a>, <a href="https://hdl.handle.net/2078.5/278555">accessible version</a>). It includes <strong>(i)</strong> a summary of the final tournament on <code>basesWorkers16x16A</code> (final standings and head-to-head matrix), <strong>(ii)</strong> one recorded game per starting position (P0 and P1) for each of the 18 opponents in the tournament, and <strong>(iii)</strong> detailed game-theoretic metrics (Nash, Alpha-Rank, Copeland, robustness) behind the ranking.
 </div>
 
 <details class="page-toc" id="page-toc">
