@@ -1,6 +1,6 @@
 # Deep Reinforcement Learning for Competitive Agents in MicroRTS
 
-> **Architecture, Training, and Tournament Evaluation** — Supplementary materials website for a Work-in-Progress paper by [Mathis Delsart](https://github.com/mathisdelsart).
+> **Architecture, Training, and Tournament Evaluation** — Supplementary material for the IEEE CoG 2026 paper *Combining Spatial and Entity-Based Reasoning for Competitive MicroRTS via U-Net and Transformers* by [Mathis Delsart](https://github.com/mathisdelsart) ([DOI](https://doi.org/10.1109/CoG67430.2026.11778701) · [accessible version](https://hdl.handle.net/2078.5/278555)).
 
 This repository hosts the source of a Jekyll-based GitHub Pages site that collects **reproducible evidence** behind the tournament results reported in the paper: game recordings, head-to-head matrices, and game-theoretic rankings (Nash, Alpha-Rank, Copeland, robustness) for a deep RL agent trained and evaluated on the single-map `basesWorkers16x16A` MicroRTS setting.
 
@@ -24,9 +24,10 @@ The site is organised into three sections that mirror the paper's evaluation pro
 | Metric | Value |
 | :--- | :--- |
 | Opponents in final tournament | **18** |
+| Tournament win rate (19-agent round-robin) | **96.67 %** |
 | Games shown on the page | **36** (both starting positions) |
 | Wins | **35** |
-| Win rate (deterministic play) | **97.2 %** |
+| Shown games won (deterministic play) | **97.2 %** |
 | Map | `basesWorkers16x16A` (16×16) |
 
 The single loss occurs against `WorkerRush` when the agent starts in position P0.
@@ -106,7 +107,21 @@ bundle exec jekyll serve --livereload
 
 ## Citation
 
-If you use these materials, please cite the Work-in-Progress paper. A full BibTeX entry will be added here once the preprint is available.
+If you use these materials, please cite the paper:
+
+```bibtex
+@inproceedings{delsart2026combining,
+  author    = {Delsart, Mathis and Morenville, Achille and Piette, {\'E}ric},
+  title     = {Combining Spatial and Entity-Based Reasoning for Competitive MicroRTS via U-Net and Transformers},
+  booktitle = {2026 IEEE Conference on Games (CoG)},
+  address   = {Madrid, Spain},
+  pages     = {1--4},
+  year      = {2026},
+  doi       = {10.1109/CoG67430.2026.11778701}
+}
+```
+
+The master's thesis is available on [UCLouvain DIAL](https://hdl.handle.net/2078.2/49506). It won 2nd place at the IEEE/ICTEAM Best Master Thesis Award 2026.
 
 ## Author
 
